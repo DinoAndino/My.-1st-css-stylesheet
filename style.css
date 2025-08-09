@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, Helvetica, sans-serif, 'Courier New', Courier;
+    font-size: 115%;
+ }
+ header {
+     background-color: #ad7849;
+ }
+ nav {
+     background-color: #778899;
+ }
+ main {
+     background-color: #f2f2f2;
+     font-size: 20px;
+ }
+ footer {
+     background-color: darksalmon;
+ }
+ li {
+     display: inline-block;
+     width: 300px;
+     height: 50px;
+     text-align: center;
+     margin: 15px;
+ }
+ h1 {
+     text-align: center;
+     font-family: monospace;
+     font-size: 50px;
+     color: black;
+ }
+ p {
+     line-height: 2.5;
+ }
+ a{
+    color:black;
+ }
